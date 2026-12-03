@@ -1,4 +1,4 @@
-# Terraform Introduction: 18 Oct 2025
+# Terraform Introduction
 
 ## Table of Contents
 
