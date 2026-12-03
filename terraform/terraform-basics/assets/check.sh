@@ -97,7 +97,7 @@ echo "=== Downloading .gitignore File ==="
 
 #####################################
 # Download .gitignore file 
-if curl --ssl-no-revoke -o $TARGET_DIR/.gitignore  https://raw.githubusercontent.com/aaron-dm-mcdonald/Class7-notes/refs/heads/main/101825/.gitignore 2> /dev/null; then
+if curl --ssl-no-revoke -o $TARGET_DIR/.gitignore  https://raw.githubusercontent.com/aaron-dm-mcdonald/class8-notes/refs/heads/main/terraform/terraform-basics/.gitignore 2> /dev/null; then
     echo "Successfully downloaded .gitignore"
 else
     echo "ERROR: 'curl --insecure -O <URL>' failed"
