@@ -39,9 +39,7 @@
     - Navigate to TheoWAF directory
     - Navigate to Terraform directory 
 
-5) Clone Theo's repo 
-
-6) Setup today's project folder
+5) Setup today's project folder
     - Create project folder 
     - Copy .gitignore to project folder
     - Navigate to project folder
@@ -62,22 +60,20 @@ Today there are several prereqs for class. There is a script that will automatic
 
 Run this command: 
 ```bash
-curl https://raw.githubusercontent.com/aaron-dm-mcdonald/Class7-notes/refs/heads/main/101825/check.sh | bash
+curl https://raw.githubusercontent.com/aaron-dm-mcdonald/class8-notes/refs/heads/main/terraform/terraform-basics/assets/check.sh | bash
 ```
 
 If you get a revocation error, run this instead:
 ```bash
-curl --ssl-no-revoke https://raw.githubusercontent.com/aaron-dm-mcdonald/Class7-notes/refs/heads/main/101825/check.sh | bash
+curl --ssl-no-revoke https://raw.githubusercontent.com/aaron-dm-mcdonald/class8-notes/refs/heads/main/terraform/terraform-basics/assets/check.sh | bash
 ```
-
-> **Note:** This revocation error means Git Bash is not whitelisted by an antivirus or firewall, or you're on a corporate network. This isn't a long term fix; you should work with your group to properly whitelist Git Bash.
 
 ### What the script does
 
 The script checks the following: 
 - AWS CLI installed, configured and authenticated 
 - Terraform binary is installed and up to date
-- TheoWAF folder present at `~/Documents/TheoWAF/class7/AWS/Terraform`
+- TheoWAF folder present at `~/Documents/TheoWAF/class8/SEIR_Foundations/AWS/Terraform`
 - Creates a .gitignore file
 
 It will create the TheoWAF folder structure if needed and will download a .gitignore file configured for Terraform projects.
@@ -93,7 +89,7 @@ It will create the TheoWAF folder structure if needed and will download a .gitig
 - Impossible to automate or version control
 
 ### API
-An API (Application Programming Interface) is at the heart of AWS and most cloud platforms. It allows programs, services, and computers to communicate with AWS. Every action in the AWS console actually makes API calls behind the scenes.
+An API (Application Programming Interface) is at the heart of AWS; other cloud platforms; and any other website. It allows programs, services, and computers to communicate with AWS. Every action in the AWS console actually makes API calls behind the scenes.
 
 **API call example:**
 ```
@@ -132,7 +128,7 @@ aws ec2 create-vpc --cidr-block "10.0.0.0/16" --instance-tenancy "default" --tag
 ### The Terraform Solution
 
 Terraform solves these problems by:
-- Using declarative code (describe what you want, not how to create it)
+- Using declarative code (describe what you want, not how to create it as in the imperative method)
 - Maintaining state (knows what exists and what needs to change)
 - Being idempotent (safe to run multiple times)
 - Managing dependencies automatically
@@ -143,7 +139,7 @@ Terraform solves these problems by:
 
 ### What is Terraform?
 
-Terraform is an infrastructure as code (IaC) tool that lets you define, provision, query and manage cloud resources using a declarative configuration language. Instead of clicking through the AWS console or writing complex API calls, you write code that describes your desired infrastructure, and Terraform handles all the API calls and sequencing needed to make it happen.
+Terraform is an infrastructure as code (IaC) tool that lets you define, provision, query and manage cloud resources (and other software/tools/platforms) using a declarative configuration language. Instead of clicking through the AWS console or writing complex API calls, you write code that describes your desired infrastructure, and Terraform handles all the API calls and sequencing needed to make it happen.
 
 **Official documentation:** [Terraform Docs](https://developer.hashicorp.com/terraform/docs)
 
