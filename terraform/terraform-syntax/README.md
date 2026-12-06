@@ -5,7 +5,7 @@ Scope: the `terraform`, `provider`, and `resource` blocks, and the syntax needed
 ## Table of Contents
 
 - [Comments](#comments)
-- [HCL Core Block Syntax](#hcl-core-block-syntax)
+- [HCL Core Syntax](#hcl-core-syntax)
   - [Block Syntax](#block-syntax)
   - [Arguments](#arguments)
   - [Nested Blocks](#nested-blocks)
@@ -51,7 +51,7 @@ are used sparingly. For your own projects you can use them to explain parts of t
 
 ---
 
-## HCL Core Block Syntax
+## HCL Core Syntax
 
 Terraform is written in **HCL** (HashiCorp Configuration Language). HCL has two core constructs: **blocks** and **arguments**. The `terraform`, `provider`, and `resource` blocks are all built from them.  
 
