@@ -63,7 +63,7 @@ main() {
         choco upgrade terraform -y < /dev/null
     elif command -v brew &> /dev/null; then
         echo "Found Homebrew, updating Terraform..."
-        brew update && brew upgrade terraform < /dev/null
+        brew update && brew upgrade hashicorp/tap/terraform < /dev/null
     else
         echo "No supported package manager found (choco/brew), skipping Terraform update"
     fi
