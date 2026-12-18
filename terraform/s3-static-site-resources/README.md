@@ -39,7 +39,7 @@ The bucket policy introduces a few concepts we haven't covered yet (and there is
 - [Blocking Public Access to Your Amazon S3 Storage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html): Explains why public bucket policies fail by default.
 - [Hosting a Static Website Using Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html): High-level overview of S3 website endpoints vs. REST endpoints.
 
-I don't think this is strictly necessary, but here is an [architecture diagram](./assets/architecture-v2.webp). Organize your files like [this](./assets/fire-dir.PNG). Feel free to name your Terraform files whatever you want, or just use my filenames. The completed website should look like [this](http://test-bucket-aaron-mcd-24364.s3-website-us-west-2.amazonaws.com) and the error page should look like [this](http://test-bucket-aaron-mcd-24364.s3-website-us-west-2.amazonaws.com/potato). 
+I don't think this is strictly necessary, but here is an [architecture diagram](./assets/architecture-v2.webp). Organize your files like [this](./assets/fire-dir.PNG). The files in the completed bucket should look like [this](./assets/bucket-contents.PNG). Feel free to name your Terraform files whatever you want, or just use my filenames. The completed website should look like [this](http://test-bucket-aaron-mcd-24364.s3-website-us-west-2.amazonaws.com) and the error page should look like [this](http://test-bucket-aaron-mcd-24364.s3-website-us-west-2.amazonaws.com/potato). 
 
 ## Hints & Strategy
 
