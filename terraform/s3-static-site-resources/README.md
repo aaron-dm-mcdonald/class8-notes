@@ -21,6 +21,7 @@ The goal of this lab is to recreate Maarek's static website lab (with a few mino
 - `terraform apply` must produce one output displaying the static website's endpoint (URL).
  - The web assets are provided for you (the HTML, CSS, and JS were generated with AI). If you want to customize them *after* finishing the lab, go for it. I've added comments in the HTML showing where to make edits, and you're welcome to swap in any image you like. This part is completely optional.
  - Your bucket must produce an error when you attempt to go down a path that is not valid and that error page must be the one provided. For example, `http://my-bucket.s3-website-us-west-2.amazonaws.com/DOES-NOT-EXIST` should return the error page. 
+ - Try to stay within the guidelines of the [style guide](https://developer.hashicorp.com/terraform/language/style). Particularly when it comes to code block labels (local names). 
 
 Complete this however you like, following the same workflow we use on Sundays. Try not to use AI for this lab. It's relatively straightforward, so it's great practice for reading the documentation. Feel free to work in groups, but write your own code. Take notes on your questions, design decisions, and the documentation you reference, and be prepared to explain everything you built.
 
