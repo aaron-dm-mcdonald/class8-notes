@@ -63,5 +63,5 @@ I don't think this is strictly necessary, but here is an [architecture diagram](
 - Use string interpolation to make your website URL output "clickable" (so you can Ctrl/Cmd+click it in VS Code).
 - If you did not use the `etag =` argument for object resources then try to add them now. Check this out to see what it does: [Terraform `filemd5()` Function](https://developer.hashicorp.com/terraform/language/functions/filemd5).
 - Research [Terraform Filesystem & Workspace Info (Path Expressions)](https://developer.hashicorp.com/terraform/language/expressions/references#filesystem-and-workspace-info) (`path.module`, `path.root`, and `path.cwd`), learn when to use them, and try using one in your code. Why aren't they necessary for this lab?
-- Write an AWS CLI command to pull your bucket policy and save it as `policy.json`.
+- Write an CLI command using outputs and `terraform output` to pull your bucket policy and save it as `policy.json`.
 - *(Hardest)* Rewrite the IAM bucket policy using the [`aws_iam_policy_document` Data Source](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) + `resource` pattern shown in the Terraform Registry example.
